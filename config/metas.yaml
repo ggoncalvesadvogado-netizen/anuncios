@@ -1,0 +1,17 @@
+# Metas e regras dos agentes. Valores a definir após o diagnóstico.
+orcamento_mensal: 1000.00
+abrangencia: "Estado do Rio de Janeiro"
+
+metas:
+  custo_maximo_por_conversa: null   # definir após auditoria
+  ctr_minimo_percentual: null
+  conversas_minimas_por_semana: null
+
+regras_automaticas:
+  # Ações que o agente pode executar sem aprovação.
+  pausar_anuncio_sem_conversa_apos_gasto: null   # ex.: 40.00
+
+exigem_aprovacao:
+  - alterar_orcamento
+  - criar_ou_editar_anuncio
+  - alterar_publico
