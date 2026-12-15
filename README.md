@@ -29,7 +29,7 @@ agentes/conteudo/    Agente de produção de postagens
 
 | Etapa | Entrega | Status |
 |---|---|---|
-| 1 | Auditoria da campanha atual (ver `docs/01-diagnostico.md`) | Aguardando dados |
+| 1 | Auditoria da campanha atual (ver `docs/02-auditoria-2026-12-15.md`) | Concluída |
 | 2 | Agente de monitoramento em modo leitura (relatório diário) | Não iniciado |
 | 3 | Regras automáticas seguras, demais ações com aprovação | Não iniciado |
 | 4 | Agente de conteúdo (calendário, posts, agendamento) | Não iniciado |
